@@ -1,0 +1,15 @@
+Brew & Bean Coffee
+============================
+Bill Ref: BILL-20260726-192223
+Printed: 26 Jul 2026, 07:22 PM
+Customer: Walk-in Customer
+Table: -
+Note: -
+
+Affogato       x1   ₹280
+
+Subtotal : ₹280
+Tax (5%) : ₹14
+Total    : ₹294
+============================
+Thank you for visiting!
